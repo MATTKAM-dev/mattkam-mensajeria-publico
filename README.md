@@ -4,6 +4,16 @@ Mensajería para conversaciones personales y equipos, con documentos, fotos, reu
 
 El proyecto está en un piloto privado de hasta cinco personas. Esta versión pública presenta sus funciones y documentación; el código completo se conserva por separado en un repositorio privado. No hay registro libre.
 
+## Capturas
+
+Capturas reales de una copia aislada con cuentas, mensajes, documentos y claves ficticios. No muestran conversaciones de usuarios ni claves privadas reales.
+
+| MATTKAM · acceso con cuenta propia | MATTKAM · chat cifrado y documento ficticio |
+| --- | --- |
+| ![MATTKAM · acceso con cuenta propia](capturas/mattkam-acceso.jpg) | ![MATTKAM · chat cifrado y documento ficticio](capturas/mattkam-chat-documentos.jpg) |
+
+![MATTKAM · recuperación con clave ficticia](capturas/mattkam-recuperacion.jpg)
+
 ## Funciones del piloto
 
 - Acceso con usuario y contraseña propios de MATTKAM.
